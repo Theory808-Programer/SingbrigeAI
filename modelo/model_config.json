@@ -1,0 +1,82 @@
+{
+  "frames_por_muestra": 30,
+  "sequence_len": 10,
+  "frame_features": 79,
+  "features": 1501,
+  "normalization": "shoulders_hand_xy_v1",
+  "grupos": {
+    "letras": {
+      "model_name": "mlp",
+      "feature_mode": "estatico",
+      "class_names": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z",
+        "ñ"
+      ],
+      "num_classes": 27,
+      "test_accuracy": 0.9658421672555948,
+      "cv_accuracy": 0.9658421672555948,
+      "validation": "Por grabacion: StratifiedGroupKFold(5) (datos insuficientes de: P2)",
+      "num_groups": 849
+    },
+    "palabras": {
+      "model_name": "mlp",
+      "feature_mode": "secuencia",
+      "class_names": [
+        "10",
+        "chao",
+        "como estas",
+        "hola"
+      ],
+      "num_classes": 4,
+      "test_accuracy": 0.9666666666666667,
+      "cv_accuracy": 0.9666666666666667,
+      "validation": "Por grabacion: StratifiedGroupKFold(5) (datos insuficientes de: P1, P2)",
+      "num_groups": 120
+    },
+    "numeros": {
+      "model_name": "mlp",
+      "feature_mode": "estatico",
+      "class_names": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "num_classes": 9,
+      "test_accuracy": 0.9981481481481481,
+      "cv_accuracy": 0.9981481481481481,
+      "validation": "Por grabacion: StratifiedGroupKFold(5)",
+      "num_groups": 270
+    }
+  }
+}

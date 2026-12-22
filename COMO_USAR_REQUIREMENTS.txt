@@ -1,0 +1,111 @@
+========================================
+GUÍA PARA USAR CORRECTAMENTE requirements.txt
+========================================
+
+1. ¿QUÉ ES requirements.txt?
+----------------------------------------
+Es un archivo de texto que lista las librerías (dependencias) que el
+proyecto necesita para funcionar. Con él se pueden instalar todas las
+librerías de una sola vez, sin escribirlas una por una.
+
+En este proyecto, requirements.txt contiene las librerías necesarias
+para el reconocimiento de señas (OpenCV, MediaPipe, NumPy, scikit-learn,
+joblib, matplotlib y Pillow).
+
+
+2. ¿CÓMO INSTALAR LAS DEPENDENCIAS?
+----------------------------------------
+Desde la carpeta del proyecto, abre una terminal (símbolo del sistema)
+y ejecuta:
+
+    pip install -r requirements.txt
+
+Esto instala automáticamente todas las librerías listadas.
+
+NOTA: Si aparecen errores de permisos o de "externally-managed-environment",
+agrega el parámetro --user:
+
+    pip install -r requirements.txt --user
+
+O usa un entorno virtual (sección 4).
+
+
+3. ¿CÓMO INSTALAR UNA SOLA LIBRERÍA?
+----------------------------------------
+Para instalar un paquete que aún no está en la lista:
+
+    pip install nombre_de_la_libreria
+
+Ejemplo:
+
+    pip install pandas
+
+
+4. USAR UN ENTORNO VIRTUAL (RECOMENDADO)
+----------------------------------------
+Un entorno virtual aísla las librerías del proyecto para no afectar
+ni ser afectado por otros programas de Python.
+
+Crear el entorno:
+
+    python -m venv venv
+
+Activarlo:
+  - En Windows (CMD):      venv\Scripts\activate
+  - En Windows (PowerShell): venv\Scripts\Activate.ps1
+
+Con el entorno activo, instalar las dependencias:
+
+    pip install -r requirements.txt
+
+Cuando termines de trabajar, desactiva el entorno:
+
+    deactivate
+
+
+5. ¿CÓMO AGREGAR UNA NUEVA LIBRERÍA AL ARCHIVO?
+----------------------------------------
+Después de instalar una librería nueva (paso 3), agrega su nombre al
+requirements.txt para que quede registrada. Se recomienda anotar la
+versión mínima con >=, por ejemplo:
+
+    pandas>=2.0.0
+
+Coloca cada librería en una línea separada.
+
+
+6. GENERAR EL ARCHIVO AUTOMÁTICAMENTE
+----------------------------------------
+Para crear (o actualizar) requirements.txt con todas las librerías
+instaladas en el entorno actual, ejecuta:
+
+    pip freeze > requirements.txt
+
+ADVERTENCIA: pip freeze incluye TODAS las librerías del entorno,
+incluso las que el proyecto no usa directamente. Úsalo solo si el
+entorno está limpio y dedicado a este proyecto.
+
+
+7. BUENAS PRÁCTICAS
+----------------------------------------
+- Mantén el archivo ordenado: un paquete por línea.
+- Usa versiones mínimas (>=) en lugar de versiones exactas (==) para
+  permitir actualizaciones compatibles. Usa == solo si necesitas una
+  versión específica por compatibilidad.
+- No borres librerías que otros módulos del proyecto usan.
+  Por ejemplo, joblib se usa para guardar/cargar el modelo entrenado
+  (train_model.py / recognize_gui.py).
+- Guarda requirements.txt junto al código del proyecto (como ya está), y
+  compártelo con cualquier persona que necesite reproducir el proyecto.
+
+
+8. VERIFICAR QUE TODO ESTÉ INSTALADO
+----------------------------------------
+Para comprobar que las librerías se instalaron correctamente, ejecuta
+el proyecto normalmente, por ejemplo:
+
+    python main.py
+
+Si falta alguna librería, Python mostrará un error tipo
+"ModuleNotFoundError: No module named '...'". En ese caso, instálala
+con pip y agrégala al archivo si corresponde.

@@ -1,0 +1,37 @@
+# Dataset local y carpetas de trabajo
+Datos_Señas/
+dataset_video_import/
+fallos_deteccion/
+
+# Entornos virtuales y caché de Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# IDEs y respaldos internos
+.vs/
+.idea/
+_respaldo_*/
+*.swp
+
+# Capturas y diagnósticos temporales
+_last_detected.jpg
+_diag_espacio.py
+_diag_espacio.png
+
+# Restos de pruebas y notas internas
+TestSQL.py
+Codigo_Respaldo_SQL.txt
+Instruccciones_Para_Cambios.md
+instrucciones_copilot_soporte_de_n_meros.md
+parche_reconocimiento.md
+
+# Secretos y sistema
+.env
+.env.*
+!.env.example
+Thumbs.db
+desktop.ini
+.DS_Store

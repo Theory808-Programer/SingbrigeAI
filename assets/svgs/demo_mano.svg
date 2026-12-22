@@ -1,0 +1,21 @@
+<svg width="170" height="127.5" viewBox="0 0 170 127.5" fill="#dbeafe" stroke="#3b82f6" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cada dedo es un path con curva C en la punta, colocado con <g transform> -->
+  <g transform="translate(64.5 84) rotate(-5)">
+    <path d="M -6 8 L -6 -40 C -6 -50 6 -50 6 -40 L 6 8 Z"/>
+  </g>
+  <g transform="translate(77.5 84) rotate(-1)">
+    <path d="M -6 8 L -6 -46 C -6 -56 6 -56 6 -46 L 6 8 Z"/>
+  </g>
+  <g transform="translate(90.5 84) rotate(3)">
+    <path d="M -6 8 L -6 -42 C -6 -52 6 -52 6 -42 L 6 8 Z"/>
+  </g>
+  <g transform="translate(103.5 86) rotate(9)">
+    <path d="M -6 8 L -6 -31 C -6 -41 6 -41 6 -31 L 6 8 Z"/>
+  </g>
+  <!-- Pulgar: mismo molde girado -->
+  <g transform="translate(67 98) rotate(-52)">
+    <path d="M -7 2 L -7 -34 C -7 -45 7 -45 7 -34 L 7 2 Z"/>
+  </g>
+  <!-- Palma con curvas C -->
+  <path d="M 58 80 L 112 80 C 114 100 106 118 85 120 C 64 118 56 100 58 80 Z"/>
+</svg>

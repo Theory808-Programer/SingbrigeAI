@@ -1,0 +1,17 @@
+<svg width="170" height="127.5" viewBox="0 0 170 127.5" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+  <path d="M 103.2 74.95 L 103.2 31.55" stroke="#3b82f6" stroke-width="14.2"/>
+  <path d="M 103.2 74.95 L 103.2 31.55" stroke="#dbeafe" stroke-width="11.2"/>
+  <path d="M 85 83.35 L 85 98.75" stroke="#3b82f6" stroke-width="53.4"/>
+  <path d="M 85 83.35 L 85 98.75" stroke="#dbeafe" stroke-width="50.4"/>
+  <path d="M 65.4 60.95 L 65.4 77.75" stroke="#3b82f6" stroke-width="14.2"/>
+  <path d="M 65.4 60.95 L 65.4 77.75" stroke="#dbeafe" stroke-width="11.2"/>
+  <path d="M 78 60.95 L 78 77.75" stroke="#3b82f6" stroke-width="14.2"/>
+  <path d="M 78 60.95 L 78 77.75" stroke="#dbeafe" stroke-width="11.2"/>
+  <path d="M 90.6 60.95 L 90.6 77.75" stroke="#3b82f6" stroke-width="14.2"/>
+  <path d="M 90.6 60.95 L 90.6 77.75" stroke="#dbeafe" stroke-width="11.2"/>
+  <path d="M 59.8 91.75 L 93.4 83.35" stroke="#3b82f6" stroke-width="12.8"/>
+  <path d="M 59.8 91.75 L 93.4 83.35" stroke="#dbeafe" stroke-width="9.8"/>
+  <path d="M 134 20.35 L 134 56.75 L 134.12 62.34 L 134 67.44 L 133.65 72.06 L 133.07 76.19 L 132.25 79.84 L 131.2 83 L 129.92 85.67 L 128.4 87.86 L 126.65 89.56 L 124.67 90.78 L 122.45 91.51 L 120 91.75" stroke="#ef4444" stroke-width="3"/>
+  <path d="M 126.41 86.97 L 120 91.75 L 127.23 95.18" stroke="#ef4444" stroke-width="3"/>
+  <circle cx="134" cy="20.35" r="3.5" fill="#ef4444" stroke="#ef4444" stroke-width="1"/>
+</svg>

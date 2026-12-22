@@ -1,0 +1,421 @@
+{
+  "general": {
+    "titulo": "Cómo registrar una seña nueva",
+    "pasos": [
+      "Abre la pestaña 'Captura de Datos' y escribe el nombre de la seña en minúsculas, sin tildes (ejemplo: 'adios').",
+      "Pulsa 'Iniciar Captura'. El sistema crea la carpeta de la clase automáticamente.",
+      "Colócate frente a la cámara con buena luz, a un brazo de distancia, y deja solo la mano dentro del encuadre.",
+      "Pulsa 'CAPTURAR FRAME' 30 veces seguidas. Cada muestra necesita 30 frames.",
+      "Repite hasta completar 30 muestras (900 frames). Con 60 o más muestras el modelo generaliza mejor.",
+      "Cuando termines, ve a 'Entrenamiento' y entrena un modelo nuevo.",
+      "Regresa aquí: la columna de estado te dirá si la seña ya esta en el modelo."
+    ],
+    "consejo": "Varia la posición de la mano y la distancia a la cámara entre muestras. Si todas se parecen demasiado, el modelo memoriza en vez de aprender. Captura también con distinta iluminación."
+  },
+  "requisitos": {
+    "frames_por_muestra": 30,
+    "muestras_minimas": 30,
+    "muestras_recomendadas": 60
+  },
+  "signos": {
+    "a": {
+      "titulo": "Letra A",
+      "descripcion": "Letra del abecedario. Forma de mano: puño cerrado con el pulgar apoyado al lado de la mano.",
+      "svg": "assets/svgs/a.svg",
+      "pasos": [
+        "Cierra la mano en un puño.",
+        "Apoya el pulgar contra el lado de la mano, junto al índice.",
+        "Mantén la muñeca recta y la mano quieta frente a la cámara."
+      ],
+      "consejo": "No dejes el pulgar por encima de los dedos; debe ir al lado del puño."
+    },
+    "b": {
+      "titulo": "Letra B",
+      "descripcion": "Letra del abecedario. Forma de mano: mano abierta con todos los dedos extendidos y juntos.",
+      "svg": "assets/svgs/b.svg",
+      "pasos": [
+        "Extiende todos los dedos de la mano.",
+        "Junta los dedos pegados entre sí.",
+        "Mantén la palma mirando hacia adelante (hacia el interlocutor)."
+      ],
+      "consejo": "Evita separar los dedos; la B se hace con la mano completamente plana."
+    },
+    "c": {
+      "titulo": "Letra C",
+      "descripcion": "Letra del abecedario. Forma de mano: mano en forma de C, como si sostuvieras una taza.",
+      "svg": "assets/svgs/c.svg",
+      "pasos": [
+        "Curva los dedos formando una C.",
+        "Mantén el pulgar separado de los dedos, en el lado opuesto.",
+        "La palma mira hacia adelante."
+      ],
+      "consejo": "La C no debe cerrarse del todo; deja un espacio entre el pulgar y los otros dedos."
+    },
+    "d": {
+      "titulo": "Letra D",
+      "descripcion": "Letra del abecedario. Forma de mano: índice extendido hacia arriba, pulgar tocando los demás dedos.",
+      "svg": "assets/svgs/d.svg",
+      "pasos": [
+        "Levanta solo el índice hacia arriba.",
+        "Une el pulgar con los dedos medio, anular y meñique.",
+        "Mantén los demás dedos cerrados."
+      ],
+      "consejo": "El índice debe ir completamente recto, no doblado."
+    },
+    "e": {
+      "titulo": "Letra E",
+      "descripcion": "Letra del abecedario. Forma de mano: puño cerrado con los dedos doblados sobre el pulgar.",
+      "svg": "assets/svgs/e.svg",
+      "pasos": [
+        "Cierra la mano en un puño.",
+        "Dobla todos los dedos sobre la palma.",
+        "El pulgar queda por dentro, cubriendo las yemas de los dedos."
+      ],
+      "consejo": "Distintos de la A: en la E el pulgar cubre los dedos, no va al lado."
+    },
+    "f": {
+      "titulo": "Letra F",
+      "descripcion": "Letra del abecedario. Forma de mano: pulgar e índice tocándose en la punta, formando un óvalo pequeño.",
+      "svg": "assets/svgs/f.svg",
+      "pasos": [
+        "Une la yema del pulgar con la yema del índice.",
+        "Mantén los otros tres dedos extendidos hacia arriba.",
+        "Forma un círculo pequeño con pulgar e índice."
+      ],
+      "consejo": "No cierres el círculo completamente; deja un pequeño espacio entre pulgar e índice."
+    },
+    "g": {
+      "titulo": "Letra G",
+      "descripcion": "Letra del abecedario. Forma de mano: índice y pulgar extendidos, formando una G.",
+      "svg": "assets/svgs/g.svg",
+      "pasos": [
+        "Extiende el índice y el pulgar separados.",
+        "Mantén los otros dedos cerrados.",
+        "La mano queda en posición de pistola sin gatillo."
+      ],
+      "consejo": "El índice y pulgar no deben tocarse."
+    },
+    "h": {
+      "titulo": "Letra H",
+      "descripcion": "Letra del abecedario. Forma de mano: índice y medio extendidos y juntos, los demás cerrados.",
+      "svg": "assets/svgs/h.svg",
+      "pasos": [
+        "Extiende el índice y el medio pegados entre sí.",
+        "Mantén el pulgar, anular y meñique cerrados.",
+        "La palma mira hacia adelante."
+      ],
+      "consejo": "El índice y medio deben ir pegados, no separados."
+    },
+    "i": {
+      "titulo": "Letra I",
+      "descripcion": "Letra del abecedario. Forma de mano: solo el dedo meñique extendido, el resto cerrado.",
+      "svg": "assets/svgs/i.svg",
+      "pasos": [
+        "Cierra la mano en un puño.",
+        "Extiende solo el meñique hacia arriba.",
+        "Mantén el puño quieto."
+      ],
+      "consejo": "Es el meñique, no el índice, el que se extiende en la I."
+    },
+    "j": {
+      "titulo": "Letra J",
+      "descripcion": "Letra del abecedario. Forma de mano: meñique extendido que traza una J en el aire.",
+      "svg": "assets/svgs/j.svg",
+      "pasos": [
+        "Extiende solo el meñique hacia arriba.",
+        "Mueve la mano dibujando una J hacia abajo y curvar hacia la izquierda.",
+        "Es una letra con movimiento; captura varias repeticiones."
+      ],
+      "consejo": "La J es dinámica; necesitas muestras con el movimiento completo."
+    },
+    "k": {
+      "titulo": "Letra K",
+      "descripcion": "Letra del abecedario. Forma de mano: índice y medio extendidos en V, pulgar tocando el medio.",
+      "svg": "assets/svgs/k.svg",
+      "pasos": [
+        "Extiende el índice y el medio formando una V.",
+        "Coloca el pulgar tocando la base del dedo medio.",
+        "Mantén anular y meñique cerrados."
+      ],
+      "consejo": "El pulgar toca el dedo medio, no el índice."
+    },
+    "l": {
+      "titulo": "Letra L",
+      "descripcion": "Letra del abecedario. Forma de mano: pulgar e índice formando una L en ángulo recto.",
+      "svg": "assets/svgs/l.svg",
+      "pasos": [
+        "Extiende el pulgar y el índice en ángulo recto (L).",
+        "Mantén los otros tres dedos cerrados.",
+        "La palma mira hacia ti (hacia adentro)."
+      ],
+      "consejo": "El ángulo entre pulgar e índice debe ser de aproximadamente 90 grados."
+    },
+    "m": {
+      "titulo": "Letra M",
+      "descripcion": "Letra del abecedario. Forma de mano: puño cerrado con el pulgar sobre los tres dedos centrales.",
+      "svg": "assets/svgs/m.svg",
+      "pasos": [
+        "Cierra la mano en un puño.",
+        "Coloca el pulgar sobre los dedos medio, anular y meñique.",
+        "El índice queda doblado bajo el pulgar."
+      ],
+      "consejo": "El pulgar va sobre los dedos, no al lado como en la A."
+    },
+    "n": {
+      "titulo": "Letra N",
+      "descripcion": "Letra del abecedario. Forma de mano: puño cerrado con el pulgar sobre dos dedos (índice y medio).",
+      "svg": "assets/svgs/n.svg",
+      "pasos": [
+        "Cierra la mano en un puño.",
+        "Coloca el pulgar sobre los dedos índice y medio.",
+        "Mantén anular y meñique doblados bajo el pulgar."
+      ],
+      "consejo": "Similar a la M pero el pulgar cubre solo dos dedos."
+    },
+    "ñ": {
+      "titulo": "Letra Ñ",
+      "descripcion": "Letra del abecedario (español). Forma de mano: similar a la N pero con movimiento de tilde.",
+      "svg": "assets/svgs/ñ.svg",
+      "pasos": [
+        "Haz la forma de la N (pulgar sobre índice y medio).",
+        "Mueve la mano dibujando una tilde (~ ) en el aire.",
+        "Es una letra con movimiento."
+      ],
+      "consejo": "La ñ requiere movimiento; captura la trayectoria completa."
+    },
+    "o": {
+      "titulo": "Letra O",
+      "descripcion": "Letra del abecedario. Forma de mano: pulgar e índice tocándose formando un círculo (O).",
+      "svg": "assets/svgs/o.svg",
+      "pasos": [
+        "Une la yema del pulgar con la yema del índice.",
+        "Forma un círculo redondo como la letra O.",
+        "Mantén los otros dedos extendidos o ligeramente curvados."
+      ],
+      "consejo": "El círculo debe cerrarse del todo; pulgar e índice se tocan."
+    },
+    "p": {
+      "titulo": "Letra P",
+      "descripcion": "Letra del abecedario. Forma de mano: índice extendido hacia abajo, pulgar sobre el medio.",
+      "svg": "assets/svgs/p.svg",
+      "pasos": [
+        "Extiende el índice hacia abajo.",
+        "Coloca el pulgar sobre el dedo medio.",
+        "Mantén los otros dedos cerrados."
+      ],
+      "consejo": "El índice apunta hacia abajo, no hacia arriba."
+    },
+    "q": {
+      "titulo": "Letra Q",
+      "descripcion": "Letra del abecedario. Forma de mano: índice y pulgar formando una Q, dedo medio extendido hacia abajo.",
+      "svg": "assets/svgs/q.svg",
+      "pasos": [
+        "Une pulgar e índice formando un círculo.",
+        "Extiende el dedo medio hacia abajo como el rabito de la Q.",
+        "Mantén anular y meñique cerrados."
+      ],
+      "consejo": "El dedo medio apuntando hacia abajo diferencia a la Q de la O."
+    },
+    "r": {
+      "titulo": "Letra R",
+      "descripcion": "Letra del abecedario. Forma de mano: índice cruzado sobre el medio, los demás cerrados.",
+      "svg": "assets/svgs/r.svg",
+      "pasos": [
+        "Cruza el índice sobre el dedo medio.",
+        "Mantén pulgar, anular y meñique cerrados.",
+        "La mano queda en posición de R."
+      ],
+      "consejo": "El índice va por encima del medio, no al lado."
+    },
+    "s": {
+      "titulo": "Letra S",
+      "descripcion": "Letra del abecedario. Forma de mano: puño cerrado con el pulgar por delante de los dedos.",
+      "svg": "assets/svgs/s.svg",
+      "pasos": [
+        "Cierra la mano en un puño.",
+        "Coloca el pulgar por delante, cerrando los dedos.",
+        "Mantén el puño firme y quieto."
+      ],
+      "consejo": "La S es un puño cerrado completo, similar al puño de 'fuerza'."
+    },
+    "t": {
+      "titulo": "Letra T",
+      "descripcion": "Letra del abecedario. Forma de mano: puño cerrado con el pulgar entre índice y medio.",
+      "svg": "assets/svgs/t.svg",
+      "pasos": [
+        "Cierra la mano en un puño.",
+        "Coloca el pulgar entre los dedos índice y medio.",
+        "Mantén el resto de los dedos doblados."
+      ],
+      "consejo": "El pulgar se asoma entre índice y medio, como si sujetara algo pequeño."
+    },
+    "u": {
+      "titulo": "Letra U",
+      "descripcion": "Letra del abecedario. Forma de mano: índice y medio extendidos y juntos en forma de U.",
+      "svg": "assets/svgs/u.svg",
+      "pasos": [
+        "Extiende el índice y el medio juntos.",
+        "Mantén los demás dedos cerrados.",
+        "La palma mira hacia adelante."
+      ],
+      "consejo": "El índice y medio van pegados, formando una U."
+    },
+    "v": {
+      "titulo": "Letra V",
+      "descripcion": "Letra del abecedario. Forma de mano: índice y medio extendidos separados en forma de V.",
+      "svg": "assets/svgs/v.svg",
+      "pasos": [
+        "Extiende el índice y el medio separados (V).",
+        "Mantén pulgar, anular y meñique cerrados.",
+        "La palma mira hacia adelante."
+      ],
+      "consejo": "A diferencia de la H, en la V los dedos están separados."
+    },
+    "w": {
+      "titulo": "Letra W",
+      "descripcion": "Letra del abecedario. Forma de mano: índice, medio y anular extendidos.",
+      "svg": "assets/svgs/w.svg",
+      "pasos": [
+        "Extiende índice, medio y anular juntos.",
+        "Mantén pulgar y meñique cerrados.",
+        "Tres dedos hacia arriba como una W."
+      ],
+      "consejo": "Usa tres dedos, no dos como en la V."
+    },
+    "x": {
+      "titulo": "Letra X",
+      "descripcion": "Letra del abecedario. Forma de mano: puño con el índice flexionado formando una gancho (X).",
+      "svg": "assets/svgs/x.svg",
+      "pasos": [
+        "Cierra la mano en un puño.",
+        "Flexiona solo el índice hacia adelante (gancho).",
+        "Mantén el pulgar sobre el índice."
+      ],
+      "consejo": "El índice queda doblado como una gancha, no extendido."
+    },
+    "y": {
+      "titulo": "Letra Y",
+      "descripcion": "Letra del abecedario. Forma de mano: pulgar y meñique extendidos, los tres dedos del medio cerrados.",
+      "svg": "assets/svgs/y.svg",
+      "pasos": [
+        "Extiende el pulgar y el meñique hacia afuera.",
+        "Mantén índice, medio y anular cerrados.",
+        "Forma la clásica seña de 'llámame'."
+      ],
+      "consejo": "Pulgar y meñique hacia afuera, los demás dedos cerrados."
+    },
+    "z": {
+      "titulo": "Letra Z",
+      "descripcion": "Letra del abecedario. Forma de mano: índice extendido que traza una Z en el aire.",
+      "svg": "assets/svgs/z.svg",
+      "pasos": [
+        "Extiende solo el índice hacia adelante.",
+        "Mueve la mano dibujando una Z (arriba, diagonal, abajo).",
+        "Es una letra con movimiento; captura varias repeticiones."
+      ],
+      "consejo": "La Z es dinámica; necesita muestras con el movimiento completo."
+    },
+    "hola": {
+      "titulo": "Hola",
+      "descripcion": "Saludo estándar. Se hace con la mano abierta, como si saludaras a un amigo.",
+      "svg": "assets/svgs/abierta.svg",
+      "pasos": [
+        "Levanta la mano dominante a la altura de la sien o del hombro.",
+        "Junta los dedos y apunta la palma hacia adelante, sin rotar la muñeca.",
+        "Mueve la mano hacia afuera y adelante desde la muñeca, como un saludo militar suave.",
+        "Sostén la mano quieta al terminar, unos segundos, sin bajar el brazo de golpe."
+      ],
+      "consejo": "El error más común es rotar la palma hacia abajo. Mantén la palma mirando al frente durante todo el movimiento."
+    },
+    "gracias": {
+      "titulo": "Gracias",
+      "descripcion": "Agradecimiento. Se realiza con el puño cerrado saliendo desde la barbilla.",
+      "svg": "assets/svgs/puño.svg",
+      "pasos": [
+        "Cierra la mano en un puño, con el pulgar arriba, apoyada cerca de la barbilla o los labios.",
+        "Sin abrir los dedos, lleva el puño hacia adelante y hacia abajo.",
+        "Termina con la palma mirando hacia arriba, como si ofrecieras algo.",
+        "Mantén la posición final un momento antes de retirar la mano."
+      ],
+      "consejo": "El movimiento va de la barbilla hacia adelante y abajo. No hagas un círculo con la mano, ese es otro gesto."
+    },
+    "ayuda": {
+      "titulo": "Ayuda",
+      "descripcion": "Petición de ayuda. Se hacen las dos manos: un puño apoyado sobre la palma abierta.",
+      "svg": "assets/svgs/abierta.svg",
+      "pasos": [
+        "Extiende el antebrazo izquierdo con la palma hacia arriba, a la altura de la cintura o el pecho.",
+        "Cierra la mano derecha en un puño y apoya los dedos sobre la palma izquierda.",
+        "Levanta ambas manos unos centímetros a la vez, como si las alzaras.",
+        "Baja las manos manteniendo el contacto entre puño y palma."
+      ],
+      "consejo": "Este gesto usa las dos manos. El sistema solo lee una, así que al capturarlo encuadra bien la mano dominante (la derecha) y deja la otra fuera del encuadre para no confundirlo."
+    },
+    "adios": {
+      "titulo": "Adiós",
+      "descripcion": "Despedida. Movimiento de la mano abierta balanceándose hacia los lados.",
+      "svg": "assets/svgs/abierta.svg",
+      "pasos": [
+        "Levanta la mano abierta con la palma hacia el interlocutor.",
+        "Mueve la mano varias veces de lado a lado, como un gesto de 'chau'.",
+        "Repite el balanceo unas dos o tres veces y retira la mano."
+      ],
+      "consejo": "Alterna la velocidad del balanceo entre muestras para que el modelo no dependa de un único patrón."
+    },
+    "si": {
+      "titulo": "Sí",
+      "descripcion": "Afirmación. Puño cerrado que se mueve como un martillo hacia abajo.",
+      "svg": "assets/svgs/puño.svg",
+      "pasos": [
+        "Cierra la mano en un puño con el pulgar arriba.",
+        "Mueve el puño varias veces hacia arriba y hacia abajo, como si golpearas una mesa.",
+        "Mantén el antebrazo quieto: solo se mueve la muñeca."
+      ],
+      "consejo": "Se parece mucho a 'no' si cambias la dirección del movimiento. Mantén siempre el mismo sentido al capturar."
+    },
+    "no": {
+      "titulo": "No",
+      "descripcion": "Negación. Dedos índice y pulgar juntos que se cierran sobre el pulgar.",
+      "svg": "assets/svgs/pinza.svg",
+      "pasos": [
+        "Junta las yemas del índice y del pulgar formando un círculo pequeño.",
+        "Deja el resto de los dedos extendidos hacia arriba.",
+        "Cierra y abre ese círculo dos o tres veces, como si pellizcaras."
+      ],
+      "consejo": "Este gesto se confunde con 'ok' si abres demasiado el círculo. Mantén el contacto entre las yemas en todos los frames."
+    },
+    "cocina": {
+      "titulo": "Cocina",
+      "descripcion": "Seña común de la palabra cocina.",
+      "svg": "assets/svgs/abierta.svg",
+      "pasos": [
+        "Seña de palabra común del modelo.",
+        "Captura esta seña en la pestaña 'Captura de Datos' para agregar datos.",
+        "Luego entrena un modelo que incluya esta clase."
+      ],
+      "consejo": "Agrega datos de esta seña para que el modelo la reconozca."
+    },
+    "norma": {
+      "titulo": "Norma",
+      "descripcion": "Seña común de la palabra norma.",
+      "svg": "assets/svgs/pinza.svg",
+      "pasos": [
+        "Seña de palabra común del modelo.",
+        "Captura esta seña en la pestaña 'Captura de Datos' para agregar datos.",
+        "Luego entrena un modelo que incluya esta clase."
+      ],
+      "consejo": "Agrega datos de esta seña para que el modelo la reconozca."
+    },
+    "oferta": {
+      "titulo": "Oferta",
+      "descripcion": "Seña común de la palabra oferta.",
+      "svg": "assets/svgs/abierta.svg",
+      "pasos": [
+        "Seña de palabra común del modelo.",
+        "Captura esta seña en la pestaña 'Captura de Datos' para agregar datos.",
+        "Luego entrena un modelo que incluya esta clase."
+      ],
+      "consejo": "Agrega datos de esta seña para que el modelo la reconozca."
+    }
+  }
+}
